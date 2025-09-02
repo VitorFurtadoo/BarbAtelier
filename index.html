@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barb Atelier - Convites e Decorações</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">
+                    <i class="fas fa-heart"></i>
+                    Barb Atelier
+                </h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Transformando Momentos em Lembranças Especiais</h2>
+                <p>Criamos convites únicos, decorações personalizadas e lembranças inesquecíveis para seus momentos mais especiais.</p>
+                <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-gift" style="font-size: 8rem; color: #87CEEB;"></i>
+            </div>
+        </section>
+
+        <section id="servicos" class="services">
+            <div class="container">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-birthday-cake"></i>
+                        <h3>Convites de Aniversário</h3>
+                        <p>Convites personalizados para todas as idades, com temas únicos e acabamento especial.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-ring"></i>
+                        <h3>Convites de Casamento</h3>
+                        <p>Convites elegantes para o dia mais especial da sua vida, com design exclusivo.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>Decorações de Papel</h3>
+                        <p>Decorações criativas em papel para festas, eventos e celebrações especiais.</p>
+                    </div>
+                    <div class="service-card centralized">
+                        <i class="fas fa-gift"></i>
+                        <h3>Lembranças</h3>
+                        <p>Lembranças personalizadas que guardam para sempre os melhores momentos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog">
+            <div class="container">
+                <h2 class="section-title">Nosso Catálogo</h2>
+                <div class="catalog-filter">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="convites">Convites</button>
+                    <button class="filter-btn" data-filter="decoracoes">Decorações</button>
+                    <button class="filter-btn" data-filter="lembrancas">Lembranças</button>
+                </div>
+                <div class="catalog-grid">
+                    <div class="catalog-item convites" onclick="openProductDetail('convite-princesa')">
+                        <div class="item-image">
+                            <i class="fas fa-envelope" style="font-size: 4rem; color: #87CEEB;"></i>
+                        </div>
+                        <h3>Convite Infantil Princesa</h3>
+                        <p>Convite temático com acabamento especial</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                    <div class="catalog-item convites" onclick="openProductDetail('convite-casamento')">
+                        <div class="item-image">
+                            <i class="fas fa-heart" style="font-size: 4rem; color: #FFB6C1;"></i>
+                        </div>
+                        <h3>Convite de Casamento Clássico</h3>
+                        <p>Design elegante com detalhes dourados</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                    <div class="catalog-item decoracoes" onclick="openProductDetail('decoracao-estrelas')">
+                        <div class="item-image">
+                            <i class="fas fa-star" style="font-size: 4rem; color: #FFD700;"></i>
+                        </div>
+                        <h3>Decoração Estrelas</h3>
+                        <p>Decoração em papel com tema espacial</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                    <div class="catalog-item lembrancas" onclick="openProductDetail('marcador-personalizado')">
+                        <div class="item-image">
+                            <i class="fas fa-bookmark" style="font-size: 4rem; color: #98FB98;"></i>
+                        </div>
+                        <h3>Marcador Personalizado</h3>
+                        <p>Lembrança especial para eventos</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                    <div class="catalog-item decoracoes" onclick="openProductDetail('flores-papel')">
+                        <div class="item-image">
+                            <i class="fas fa-flower-tulip" style="font-size: 4rem; color: #DDA0DD;"></i>
+                        </div>
+                        <h3>Flores de Papel</h3>
+                        <p>Decoração delicada para festas</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                    <div class="catalog-item convites" onclick="openProductDetail('convite-carrinhos')">
+                        <div class="item-image">
+                            <i class="fas fa-car" style="font-size: 4rem; color: #87CEEB;"></i>
+                        </div>
+                        <h3>Convite Carrinhos</h3>
+                        <p>Tema automotivo para meninos</p>
+                        <div class="item-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>Ver Detalhes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Sobre Nós</h2>
+                        <p>Com paixão pela criatividade e atenção aos detalhes, nossa papelaria especializa-se em criar peças únicas que tornam seus momentos especiais ainda mais memoráveis.</p>
+                        <p>Cada convite, decoração e lembrança é cuidadosamente crafted com amor e dedicação, pensando em fazer do seu evento uma experiência inesquecível.</p>
+                        <div class="about-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Designs Personalizados</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Qualidade Premium</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Entrega Rápida</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <i class="fas fa-scissors" style="font-size: 6rem; color: #87CEEB;"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Telefone</h3>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>E-mail</h3>
+                                <p>contato@barbatelier.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h3>Instagram</h3>
+                                <p>@barbatelier</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h3>WhatsApp</h3>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Seu e-mail" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Barb Atelier</h3>
+                    <p>Transformando momentos em lembranças especiais desde 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#catalogo">Catálogo</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Siga-nos</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Barb Atelier. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
